@@ -161,7 +161,24 @@ section { padding: 65px 22px; }
 }
 .line { width: 90px; height: 1px; background: #b69b6b; margin: 24px auto; }
 .invitation-text { font-size: 15px; line-height: 3; color: #655b4e; }
-.invitation-heart { color: #b69b6b; font-size: 27px; margin-top: 20px; }
+.invitation-heart {
+  color: #b69b6b;
+  font-size: 27px;
+  margin-top: 20px;
+  animation: heartPulse 2s ease-in-out infinite;
+  display: inline-block;
+}
+
+@keyframes heartPulse {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.75;
+  }
+  50% {
+    transform: scale(1.25);
+    opacity: 1;
+  }
+}
 /* انیمیشن متن‌های صفحه دعوت‌نامه */
 .opening-lines,
 .closing-lines {
@@ -567,18 +584,14 @@ section { padding: 65px 22px; }
     <h2 class="heading love-heading">به نام عشق</h2>
     <div class="line"></div>
     <div class="invitation-text opening-lines text-reveal">
-  خدا خواست،<br>
-  دل‌هایمان خواست،<br>
-  و حالا نوبت حضور گرم شماست...
+  با قلبی سرشار از عشق<br>
+  لحظه‌های ناب را<br>
+  با حضور گرم شما<br>
+  جشن خواهیم گرفت...
 </div>
 
 <div class="text-divider text-reveal"></div>
 
-<div class="invitation-text closing-lines text-reveal">
-  دعوتید به جشن آغاز زندگی مشترکمان؛<br>
-  تا در کنار عزیزانمان،<br>
-  خاطره‌ای زیبا از این شب بسازیم.
-</div>
     <div class="invitation-heart">♡</div>
   </div>
 </section>
