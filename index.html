@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>دعوت‌نامه عروسی سمیرا و حسین</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Lemonada:wght@400;500;600;700&family=Vazirmatn:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+   @import url('https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;500&display=swap');
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: 'Vazirmatn', Tahoma, sans-serif;
+  background: #f8f4ec;
+  color: #494238;
+  text-align: center;
+  overflow-x: hidden;
+}
+section { padding: 65px 22px; }
+
+/* صفحه اول؛ تصویر پس‌زمینه مستقل است تا نوشته‌ها واضح و قابل ویرایش بمانند */
+.hero {
+  min-height: 100svh;
+  width: 100%;
+  padding: 90px 28px 105px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background-color: #f7ead7;
+}
+
+/* تصویر پس‌زمینه */
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: -5px;
+  background-image: url("./back.jfif");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  filter: blur(0.5px);
+  opacity: 0.50;
+  z-index: -2;
+}
+
+/* قاب طلایی */
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 5.5% 5%;
+  border: 1px solid rgba(177, 132, 65, 0.7);
+  border-radius: 150px 150px 18px 18px;
+  box-shadow:
+    inset 0 0 0 4px rgba(255,255,255,0.4),
+    inset 0 0 0 5px rgba(177,132,65,0.22),
+    0 0 15px rgba(142,103,48,0.12);
+  pointer-events: none;
+  z-index: -1;
+}
+
+.hero > * {
+  position: relative;
+  z-index: 1;
+}
+.hero > * {
+  position: relative;
+  z-index: 1;
+}
+.hero-content {
+  width: min(100%, 430px);
+  position: relative;
+  z-index: 1;
+  padding: 18px 8px;
+  text-shadow: 0 1px 12px rgba(255,250,239,.75);
+}
+.small-title {
+  color: #8e642f;
+  font-family: Georgia, serif;
+  font-size: 11px;
+  letter-spacing: 4px;
+  margin-bottom: 25px;
+}
+.names {
+  font-family: 'Noto Nastaliq Urdu', serif !important;
+  font-size: clamp(42px, 12vw, 58px);
+  font-weight: 400;
+  line-height: 2;
+  color: #795126;
+  text-shadow: 0 2px 8px rgba(123,83,35,.12);
+}
+.amp {
+  display: inline-block;
+  font-family: Georgia, serif;
+  font-size: 31px;
+  font-weight: 400;
+  color: #b58a4d;
+  line-height: 1.3;
+}
+.hero-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin: 17px auto 19px;
+  color: #ae8041;
+  font-size: 20px;
+}
+.hero-divider::before, .hero-divider::after {
+  content: "";
+  display: block;
+  width: 55px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #b58a4d);
+}
+.hero-divider::after { transform: rotate(180deg); }
+.intro {
+    font-family: Tahoma, Arial, sans-serif !important;
+    font-size: 16px;
+    font-weight: 400;
+    font-style: normal;
+    color: #80613b;
+    line-height: 2;
+    margin-top: 8px;
+}
+.scroll {
+  position: absolute;
+  bottom: 7.5%;
+  left: 0;
+  right: 0;
+  color: #8e642f;
+  font-size: 12px;
+  line-height: 2;
+  animation: gentle 2s infinite;
+  z-index: 1;
+}
+@keyframes gentle { 0%,100% { transform: translateY(0); } 50% { transform: translateY(6px); } }
+
+/* بخش دعوت‌نامه */
+.invitation { background: #fffdf8; padding: 75px 28px; }
+.invitation-card {
+  max-width: 430px; margin: auto; padding: 42px 22px;
+  border: 1px solid #d5bd91; outline: 1px solid #e8dcc5;
+  outline-offset: 6px; background: linear-gradient(145deg,#fffefa,#faf5eb);
+}
+.invitation-flower { color: #b69b6b; font-size: 30px; margin-bottom: 20px; }
+.heading { color: #94794f; font-size: 23px; font-weight: 400; margin-bottom: 25px; }
+.invitation .heading { font-size: 25px; margin-bottom: 18px; }
+.love-heading {
+  font-family: 'Noto Nastaliq Urdu', serif !important;
+  font-size: 32px !important;
+  font-weight: 400;
+  line-height: 2;
+  color: #795126;
+}
+.line { width: 90px; height: 1px; background: #b69b6b; margin: 24px auto; }
+.invitation-text { font-size: 15px; line-height: 3; color: #655b4e; }
+.invitation-heart { color: #b69b6b; font-size: 27px; margin-top: 20px; }
+/* انیمیشن متن‌های صفحه دعوت‌نامه */
+.opening-lines,
+.closing-lines {
+  opacity: 0;
+  transition: opacity 1s ease, transform 1s ease;
+}
+
+.opening-lines {
+  transform: translateX(30px);
+}
+
+.closing-lines {
+  transform: translateY(25px);
+}
+
+.opening-lines.show {
+  opacity: 1;
+  transform: translateX(0);
+  transition-delay: 0.3s;
+}
+
+.closing-lines.show {
+  opacity: 1;
+  transform: translateY(0);
+  transition-delay: 1.2s;
+}
+
+/* خط طلایی بین دو متن */
+.text-divider {
+  width: 65px;
+  height: 1px;
+  background: #b69b6b;
+  margin: 25px auto;
+  opacity: 0;
+  transform: scaleX(0);
+  transition: all 0.8s ease;
+  transition-delay: 0.8s;
+}
+
+.text-divider.show {
+  opacity: 1;
+  transform: scaleX(1);
+}
+/* تاریخ مراسم */
+.date { background: #eee5d5; }
+.date-number { font-family: 'Aref Ruqaa', Tahoma, serif; font-size: 48px; color: #92774e; margin: 18px 0; }
+.date p { line-height: 2.5; }
+
+
+/* طراحی جدید و منحنی بخش تاریخ */
+.date {
+  position: relative;
+  overflow: hidden;
+  padding: 85px 22px;
+  background:
+    radial-gradient(ellipse at 15% 20%,
+      rgba(210, 183, 135, 0.20), transparent 45%),
+    radial-gradient(ellipse at 85% 80%,
+      rgba(210, 183, 135, 0.18), transparent 45%),
+    linear-gradient(135deg,
+      #f1e7d6 0%,
+      #fffdf7 48%,
+      #f5ead9 100%);
+}
+
+.date-card {
+  max-width: 430px;
+  margin: auto;
+  padding: 45px 25px 35px;
+  position: relative;
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+/* حذف قاب داخلی قبلی */
+.date-card::before {
+  display: none;
+}
+
+.date-title h2 {
+  font-family: 'Noto Nastaliq Urdu', serif !important;
+  font-size: 34px;
+  font-weight: 400;
+  line-height: 2;
+  color: #795126;
+}
+
+.date-curve {
+  width: 90%;
+  margin: 15px auto 22px;
+}
+
+/* تاریخ سه‌ردیفه */
+.date-date {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #795126;
+  line-height: 1.7;
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 1s ease, transform 1s ease;
+}
+
+.date-day {
+  font-size: 35px;
+  font-weight: 700;
+  line-height: 1.3;
+   text-shadow: 0 0 8px rgba(190, 151, 87, 0.28),
+               0 2px 5px rgba(121, 81, 38, 0.12);
+}
+
+.date-month {
+  font-size: 25px;
+  font-weight: 700;
+  text-shadow: 0 0 7px rgba(190, 151, 87, 0.3);
+}
+
+.date-year {
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-shadow: 0 0 7px rgba(190, 151, 87, 0.3);
+}
+
+/* ساعت */
+.time-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  margin-top: 17px;
+  color: #80613b;
+  font-size: 17px;
+  opacity: 0;
+  transform: translateY(25px);
+  transition: opacity 1s ease, transform 1s ease;
+}
+
+.clock-icon {
+  font-size: 29px;
+  color: #a9854d;
+  line-height: 1;
+}
+
+/* خط منحنی و نوشته پایانی */
+.date-bottom {
+  width: 90%;
+  margin: 20px auto 0;
+  color: #a18456;
+  font-size: 13px;
+}
+
+.date-bottom p {
+  margin-top: 8px;
+}
+
+/* انیمیشن هنگام رسیدن به بخش تاریخ */
+.date.show .date-date {
+  opacity: 1;
+  transform: translateY(0);
+  transition-delay: .2s;
+}
+
+.date.show .time-box {
+  opacity: 1;
+  transform: translateY(0);
+  transition-delay: .9s;
+}
+
+@media (max-width: 380px) {
+  .date-card {
+    padding: 43px 18px 28px;
+  }
+
+  .date-day {
+    font-size: 50px;
+  }
+}
+ {
+  .date-card {
+    padding: 30px 14px;
+  }
+
+  .date-box {
+    font-size: 18px;
+    padding: 12px 16px;
+  }
+}
+
+
+/* بخش محل برگزاری */
+.venue {
+  position: relative;
+  overflow: hidden;
+  padding: 85px 22px 75px;
+  background:
+    radial-gradient(ellipse at 15% 15%,
+      rgba(210,183,135,.22), transparent 45%),
+    radial-gradient(ellipse at 85% 85%,
+      rgba(210,183,135,.20), transparent 45%),
+    linear-gradient(145deg,
+      #f5ead9, #fffdf8 50%, #f1e6d5);
+}
+
+/* عنوان نستعلیق */
+.venue-title {
+  font-family: 'Noto Nastaliq Urdu', serif !important;
+  font-size: 34px;
+  font-weight: 400;
+  line-height: 2;
+  color: #795126;
+  text-shadow: 0 2px 9px rgba(190,151,87,.3);
+}
+
+/* منحنی درخشان */
+.venue-curve {
+  width: 90%;
+  max-width: 330px;
+  margin: 18px auto 25px;
+  filter: drop-shadow(0 0 5px rgba(190,151,87,.7))
+          drop-shadow(0 0 10px rgba(190,151,87,.3));
+}
+
+/* آدرس */
+.venue-address {
+  font-size: 14px;
+  line-height: 2.5;
+  color: #685944;
+  margin: 15px auto 35px;
+}
+
+/* عنوان مسیریابی */
+.route-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #94794f;
+  font-size: 14px;
+  margin: 25px auto;
+}
+
+.route-heading::before,
+.route-heading::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #b69b6b);
+}
+
+.route-heading::after {
+  transform: rotate(180deg);
+}
+
+/* قاب‌های مسیریاب */
+.route-options {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  max-width: 430px;
+  margin: auto;
+}
+
+.route-card {
+  flex: 1;
+  min-width: 0;
+  padding: 17px 5px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  text-decoration: none;
+  color: #765d3b;
+  font-size: 12px;
+  background: linear-gradient(145deg, #fffefa, #f8f0e3);
+  border: 1px solid rgba(182,155,107,.65);
+  border-radius: 17px;
+  box-shadow: 0 5px 16px rgba(111,83,43,.08);
+  transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.route-card:active {
+  transform: scale(.95);
+}
+
+.route-icon {
+  width: 43px;
+  height: 43px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  font-size: 32px;
+  line-height: 1;
+  background: rgba(182,155,107,.13);
+}
+
+.balad .route-icon {
+  color: #268bd2;
+}
+
+.google .route-icon {
+  color: #4285f4;
+}
+
+.neshan .route-icon {
+  color: #27966a;
+}
+
+@media (max-width: 380px) {
+  .route-options {
+    gap: 7px;
+  }
+
+  .route-card {
+    font-size: 11px;
+    padding: 14px 3px;
+  }
+
+  .venue-title {
+    font-size: 31px;
+  }
+}
+
+
+/* پس‌زمینه ساده و لطیف صفحه اول */
+.hero {
+    background-image:
+        radial-gradient(
+            circle at 50% 20%,
+            rgba(255,255,255,0.95),
+            transparent 55%
+        ),
+        linear-gradient(
+            145deg,
+            #f8f1e7,
+            #fffdf8 50%,
+            #f3e9d9
+        ) !important;
+
+    background-color: #faf5ec !important;
+    background-size: cover;
+    background-position: center;
+}
+.route-card img {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+  display: block;
+  border-radius: 12px;
+}
+
+.route-card {
+  min-height: 115px;
+}
+.music-button {
+  position: fixed;
+  bottom: 22px;
+  right: 20px;
+  z-index: 9999;
+  width: 48px;
+  height: 48px;
+  border: 1px solid #b69b6b;
+  border-radius: 50%;
+  background: linear-gradient(145deg, #fffdf8, #f1e5d1);
+  color: #947344;
+  font-size: 27px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 14px rgba(121, 81, 38, 0.18);
+  cursor: pointer;
+  transition: .3s ease;
+}
+
+.music-button:active {
+  transform: scale(.9);
+}
+</style>
+</head>
+<body>
+<audio id="weddingMusic" loop>
+  <source src="wedding-music.mp3.mp3" type="audio/mpeg">
+</audio>
+<button id="musicButton" class="music-button" aria-label="پخش موسیقی">
+  ♫
+</button>
+<section class="hero">
+  <div class="hero-content">
+    <div class="small-title">WEDDING INVITATION</div>
+    <h1 class="names">سمیرا<br><span class="amp">&</span><br>حسین</h1>
+    <div class="hero-divider">♡</div>
+    <p class="intro">باهم، برای هم تا همیشه...</p>
+  </div>
+  <div class="scroll">برای ادامه به پایین بروید<br>↓</div>
+</section>
+
+<section class="invitation reveal">
+  <div class="invitation-card">
+    <h2 class="heading love-heading">به نام عشق</h2>
+    <div class="line"></div>
+    <div class="invitation-text opening-lines text-reveal">
+  خدا خواست،<br>
+  دل‌هایمان خواست،<br>
+  و حالا نوبت حضور گرم شماست...
+</div>
+
+<div class="text-divider text-reveal"></div>
+
+<div class="invitation-text closing-lines text-reveal">
+  دعوتید به جشن آغاز زندگی مشترکمان؛<br>
+  تا در کنار عزیزانمان،<br>
+  خاطره‌ای زیبا از این شب بسازیم.
+</div>
+    <div class="invitation-heart">♡</div>
+  </div>
+</section>
+
+<section class="date reveal">
+  <div class="date-card">
+
+    <div class="date-title">
+      <h2>قرار ما</h2>
+    </div>
+
+    <div class="date-curve">
+      <svg viewBox="0 0 300 34" width="100%">
+        <path d="M8 17 Q75 -2 137 16"
+          fill="none" stroke="#b69b6b" stroke-width="1.2"/>
+        <path d="M163 16 Q225 -2 292 17"
+          fill="none" stroke="#b69b6b" stroke-width="1.2"/>
+        <path d="M150 25
+          C145 20 136 14 142 9
+          C146 5 150 10 150 13
+          C150 10 154 5 158 9
+          C164 14 155 20 150 25Z"
+          fill="#b69b6b"/>
+      </svg>
+    </div>
+
+    <div class="date-date">
+      <span class="date-day">۲۶</span>
+      <span class="date-month">آذر</span>
+      <span class="date-year">۱۴۰۵</span>
+    </div>
+
+    <div class="time-box">
+  <span>ساعت ۱۸:۰۰</span>
+</div>
+
+    <div class="date-bottom">
+      <svg viewBox="0 0 300 34" width="100%">
+        <path d="M8 17 Q75 -2 150 17 Q225 36 292 17"
+          fill="none" stroke="#b69b6b" stroke-width="1.2"/>
+      </svg>
+      <p>منتظر دیدار شما هستیم</p>
+    </div>
+
+  </div>
+</section>
+
+
+
+<section class="venue reveal">
+
+  <h2 class="venue-title">تالار نگین شهر</h2>
+
+  <div class="venue-curve">
+    <svg viewBox="0 0 300 34" width="100%">
+      <path d="M8 17 Q75 -2 137 16"
+        fill="none" stroke="#b69b6b" stroke-width="1.3"/>
+      <path d="M163 16 Q225 -2 292 17"
+        fill="none" stroke="#b69b6b" stroke-width="1.3"/>
+      <path d="M150 25 C145 20 136 14 142 9
+        C146 5 150 10 150 13 C150 10 154 5 158 9
+        C164 14 155 20 150 25Z"
+        fill="#b69b6b"/>
+    </svg>
+  </div>
+
+  <p class="venue-address">
+    بوئین‌زهرا، بلوار شهید سلیمانی،<br>
+    جنب پلیس راه، تالار پذیرایی نگین شهر
+  </p>
+
+  <div class="route-heading">
+    <span>مسیریابی با</span>
+  </div>
+
+  <div class="route-options">
+
+  <a class="route-card balad"
+     href="https://balad.ir/p/7rAxzUOhu6yCJT"
+     target="_blank" rel="noopener">
+    <img src="balad.png" alt="بلد">
+    <span>بلد</span>
+  </a>
+
+  <a class="route-card google"
+     href="https://www.google.com/maps/dir/?api=1&destination=35.7674372,50.0720827"
+     target="_blank" rel="noopener">
+    <img src="google-maps.png" alt="Google Maps">
+    <span>Google Maps</span>
+  </a>
+
+  <a class="route-card neshan"
+     href="https://nshn.ir/44rbvrR8yBqEIK"
+     target="_blank" rel="noopener">
+    <img src="neshan.png" alt="نشان">
+    <span>نشان</span>
+  </a>
+
+</div>
+
+</section>
+
+<script>
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) entry.target.classList.add('show');
+  });
+}, { threshold: 0.15 });
+document.querySelectorAll('.reveal').forEach(section => observer.observe(section));
+const textObserver = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('show');
+      textObserver.unobserve(entry.target);
+    }
+  });
+}, {
+  threshold: 0.4
+});
+
+document.querySelectorAll('.text-reveal').forEach(element => {
+  textObserver.observe(element);
+});
+const weddingMusic = document.getElementById('weddingMusic');
+const musicButton = document.getElementById('musicButton');
+
+musicButton.addEventListener('click', function () {
+  if (weddingMusic.paused) {
+    weddingMusic.play().then(() => {
+      musicButton.innerHTML = '♫';
+      musicButton.classList.add('playing');
+    }).catch(error => {
+      console.log('خطا در پخش موسیقی:', error);
+    });
+  } else {
+    weddingMusic.pause();
+    musicButton.innerHTML = '♪';
+    musicButton.classList.remove('playing');
+  }
+});
+</script>
+</body>
+</html>
